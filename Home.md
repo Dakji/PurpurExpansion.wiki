@@ -8,7 +8,7 @@ All the blocks added in this mod has their own recipe.
 ![purpur_stone_craft](https://github.com/user-attachments/assets/88e68231-6092-4bbe-8eca-44a81270d66f)
 
 The `Purpur stone` block has 4 variants. All of them can be crafted by putting 4 blocks in a square in the crafting area.
-The order of the variants are like this : `Purpur stone` -> `Polished purpur stone` -> `Purpur stone bricks` -> `Purpur stone tiles`.
+The order of the variants is like this : `Purpur stone` -> `Polished purpur stone` -> `Purpur stone bricks` -> `Purpur stone tiles`.
 All of these variants are available in the stonecutter.
 
 ### Dark Purpur Stone
